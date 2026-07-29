@@ -1,0 +1,32 @@
+body {background-color: rgb(22, 142, 255); font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        h1 { margin-bottom: 5px; color: white }
+        .tagline { color: #e7e7e7; font-weight: bold; margin-bottom: 30px; }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        h2 {color: white; line-height: 1.6; margin: 0; font-size: 1.1rem}
+        h3 {color: white;}
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+            align-items: center;
+        }
+        .gallery img {
+            width: 100%;
+            border-radius: 6px;
+            object-fit: contain;
+            border-radius: 12px;
+            height: 250px;
+        }
+        a { color: #4eacfe; text-decoration: none; }
+        a:hover { text-decoration: underline; }
